@@ -1,3 +1,5 @@
+/*방학동안 공부하기*/
+
 #include "threads/thread.h"
 #include <debug.h>
 #include <stddef.h>
